@@ -1,0 +1,8 @@
+{
+  "name": "23 test ",
+  "description": "24/7 Live streaming engine for Kick and RTMP platforms with local video playlist loop and foreground background service support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
